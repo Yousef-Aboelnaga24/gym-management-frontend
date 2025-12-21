@@ -7,7 +7,11 @@ function App() {
   return (
     <>
       <FaDumbbell size={60} color='#66ff66' />
-      <h1 className='text-primary'>Start Project</h1>
+      <h1 className='text-primary'>
+        Start Project With
+        <code>Farha</code>
+        <code>Fatma</code>
+      </h1>
     </>
   )
 }
